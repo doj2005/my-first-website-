@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الأول</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f4f6fb;
+      color: #20243a;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #253a78, #536bd8);
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: .95rem;
+    }
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: white;
+    }
+    .hero h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; }
+    .hero p { max-width: 650px; margin: 0 auto 25px; color: #626982; }
+    .button {
+      display: inline-block;
+      background: #536bd8;
+      color: white;
+      padding: 11px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    main { max-width: 1000px; margin: 35px auto; padding: 0 18px; }
+    section { margin-bottom: 38px; }
+    section h2 { color: #253a78; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(35, 48, 95, .07);
+    }
+    .card h3 { margin-top: 0; color: #536bd8; }
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #202b55;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>موقعي الأول</h1>
+    <nav>
+      <a href="#about">نبذة عني</a>
+      <a href="#skills">المهارات</a>
+      <a href="#projects">المشاريع</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>مرحباً بك في موقعي!</h2>
+    <p>هذه أول صفحة ويب أقوم بإنشائها باستخدام HTML وCSS. هذا المشروع بداية رحلتي في تطوير مواقع الويب.</p>
+    <a class="button" href="#about">اكتشف المزيد</a>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>نبذة عن الموقع</h2>
+      <div class="card">
+        <p>هذا موقع تجريبي بسيط للتعرّف على أساسيات تصميم صفحات الويب. تم تنظيم المحتوى إلى أقسام واضحة، مع تصميم يتناسب مع شاشات الجوال والكمبيوتر.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>المهارات المستخدمة</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>HTML</h3>
+          <p>لبناء هيكل الصفحة وتنظيم العناوين والفقرات والروابط.</p>
+        </div>
+        <div class="card">
+          <h3>CSS</h3>
+          <p>لتنسيق الألوان والخطوط والمسافات وجعل الصفحة متجاوبة.</p>
+        </div>
+        <div class="card">
+          <h3>Responsive Design</h3>
+          <p>ليظهر الموقع بشكل مناسب على مختلف أحجام الشاشات.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>المشاريع</h2>
+      <div class="card">
+        <h3>مشروعي الأول</h3>
+        <p>صفحة ويب تعريفية بسيطة، وهي محفوظة على GitHub للتدرّب على إدارة المشاريع باستخدام GitHub.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>تم إنشاء هذا الموقع للتعلّم والتجربة — 2026</p>
+  </footer>
+</body>
+</html>
